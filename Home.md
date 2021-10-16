@@ -1,59 +1,59 @@
 # Keybinder Help
-## Setup
-To setup your keybinder visit the Account page on [Nichio.de](Nichio.de/account.php)  
-## Hotkeys
+## Setup  
+To setup your keybinder visit the Account page on [Nichio.de](Nichio.de/account.php)    
+## Hotkeys  
 F2: /carkey  
-F3: /carlock
-F4: /motor
-F12: Disable / Enable Keybinder
-X: /handystatus <an/aus>
-Y: Multifunktionstaste
-.: /nimmspice
-,: /nimmdrogen
-STRG + R: /frespawn
-^: /pickwaffe
+F3: /carlock  
+F4: /motor  
+F12: Disable / Enable Keybinder  
+X: /handystatus <an/aus>  
+Y: Multifunktionstaste  
+.: /nimmspice  
+,: /nimmdrogen  
+STRG + R: /frespawn  
+^: /pickwaffe  
 
 ## Commands
-/autohp: Disable/Enable HP Updater in Chat
-/autolotto: Automatically buy a /lotto ticket
-/nc: Write into the Nichio Chat
-/hotkeys
-/befehle
-/config
-/online
-/wl
-/fsb
-/sb
-/m4
-/shotgun
-/sniper
-/ja
-/nein
-/auf
-/rlotto
-/fin
-/inv
-/skinid
-/h
-/t
-/find
-/show
-/location
-/savepos
-/vkwt
-/vkks
-/autowc
-/laufen
-/version
+/autohp: Disable/Enable HP Updater in Chat  
+/autolotto: Automatically buy a /lotto ticket  
+/nc: Write into the Nichio Chat  
+/hotkeys  
+/befehle  
+/config  
+/online  
+/wl  
+/fsb  
+/sb  
+/m4  
+/shotgun  
+/sniper  
+/ja  
+/nein  
+/auf  
+/rlotto  
+/fin  
+/inv  
+/skinid  
+/h  
+/t  
+/find  
+/show  
+/location  
+/savepos  
+/vkwt  
+/vkks  
+/autowc  
+/laufen  
+/version  
 
 ## Features
-Kill Counter
-Auto-/Zoll
-Auto-r/lotto
-Waffenteile, Spice & Drogen Nutzug
-HP Updater in Chat
-Positionlistener
-Nichio Chat
+Kill Counter  
+Auto-/Zoll  
+Auto-r/lotto  
+Waffenteile, Spice & Drogen Nutzug  
+HP Updater in Chat  
+Positionlistener  
+Nichio Chat  
 
 
 # API Usage
