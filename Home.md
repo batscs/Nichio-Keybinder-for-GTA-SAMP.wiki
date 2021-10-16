@@ -67,3 +67,18 @@ To make more use out of the API you for example request who is online by visitin
 `https://nichio.de/api/my@email.com/my_password123/request=getOnline`  
 This will return a JSON containing the key getOnline containing the Value of all the users who are online seperated by a `&`.  
 ![example_getOnline](https://i.gyazo.com/390f84461ef79fcc5811cb16e131dc09.png)  
+
+# MySQL Setup
+Following MySQL Tables are required for the databse:
+
+## chat
+UUID (varchar255) | MESSAGE (varchar255) | TIMESTAMP (double)
+
+## settings
+UUID (varchar255) | WAFFENDEALERPAKETE (integer) | DROGENDEALERPAKETE (integer) | KILLS (integer) | KILLSPRUCH (varchar255) | GANGSPRUCH (varchar255) | PICKSPRUCH (varchar255) | JASPRUCH (varchar255) | NEINSPRUCH (varchar255)
+
+## stats
+UUID (varchar255) | LOTTOS (integer) | USEWT (integer) | USEDROGEN (integer) | USESPICE (integer)
+
+## users
+COMPUTERNAME (varchar255) | USERNAME (varchar255) | INGAMENAME (varchar255) | IP (varchar255) | LAST_ONLINE (integer) | PLAYTIME (integer) | EMAIL (varchar255) | PASSWORD (varchar255) | UUID (varchar255) | LOGINTOKEN (varchar255) 
