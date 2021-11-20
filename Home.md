@@ -1,4 +1,4 @@
-# Keybinder Help
+# Keybinder Help (last update: v3.4.3)
 ## Setup  
 To setup your keybinder visit the Account page on [Nichio.de](Nichio.de/account.php)    
 ## Hotkeys  
